@@ -5,6 +5,7 @@ Recovers traces of Chrome incognito browsing from memory after the incognito win
 ```
 Timestamp (UTC) | URL | Page title | Source | Mode | Copies
 ```
+Full blog: https://www.inversecos.com/2026/12/recovering-chrome-incognito-history.html
 
 Full results are saved to `chromehist.csv` next to the script.
 
